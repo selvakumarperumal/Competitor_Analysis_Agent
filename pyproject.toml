@@ -1,0 +1,17 @@
+[project]
+name = "competitor-analysis-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai-haystack>=2.2.0",
+    "haystack-ai>=2.20.0",
+    "nltk>=3.9.2",
+    "nvidia-haystack>=0.4.0",
+    "pydantic>=2.12.4",
+    "pydantic-settings>=2.12.0",
+    "pypdf>=6.4.0",
+    "python-dotenv>=1.2.1",
+    "serpex-haystack>=1.0.0",
+]
